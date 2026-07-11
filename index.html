@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Local SEO -->
+  <title>Star Gym Kishanganj | Best 24/7 Gym in Kochadhaman, Bihar</title>
+  <meta name="description" content="Join Star Gym in Kishanganj, Bihar. 4.9-star rated gym featuring advanced equipment, clean workout environment, expert trainer Mr. Akbar, and budget-friendly plans. Open 24 Hours." />
+  <meta name="keywords" content="Star Gym, Kishanganj gym, Kochadhaman gym, 24/7 gym Bihar, Mr Akbar trainer, budget gym Kishanganj" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Star Gym Kishanganj | Best 24/7 Gym in Kochadhaman, Bihar" />
+  <meta property="og:description" content="4.9-star rated 24/7 gym with premium equipment, expert trainer Mr. Akbar, and budget-friendly plans." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#f43f0f', dark: '#c02d05', light: '#ff5b2e' },
+            ink: '#0a0a0b',
+            panel: '#111114',
+            card: '#17171b',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Oswald', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-padding-top: 80px; }
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #0a0a0b; }
+    ::-webkit-scrollbar-thumb { background: #f43f0f; border-radius: 10px; }
+    .hero-overlay {
+      background: linear-gradient(to right, rgba(10,10,11,0.95) 0%, rgba(10,10,11,0.75) 45%, rgba(10,10,11,0.5) 100%);
+    }
+    .glow { box-shadow: 0 0 40px rgba(244,63,15,0.35); }
+    .fade-slide { transition: opacity 0.5s ease, transform 0.5s ease; }
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: ''; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+      background: #f43f0f; transition: width 0.3s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+  </style>
+
+  <!-- LocalBusiness Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Star Gym",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
+    "description": "24/7 premium fitness gym in Kishanganj, Bihar. Advanced equipment, expert trainer Mr. Akbar, and budget-friendly membership plans.",
+    "@id": "https://stargym.example.com",
+    "url": "https://stargym.example.com",
+    "telephone": "+917992251491",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, Indian Bank Building, Kochadhaman",
+      "addressLocality": "Kishanganj",
+      "addressRegion": "Bihar",
+      "postalCode": "855108",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "258"
+    }
+  }
+  </script>
+</head>
+
+<body class="bg-ink text-gray-200 font-sans antialiased">
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header id="header" class="fixed top-0 inset-x-0 z-50 bg-ink/80 backdrop-blur-md border-b border-white/5">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2">
+          <span class="text-brand text-3xl leading-none">★</span>
+          <span class="font-display text-2xl font-700 tracking-wide text-white">STAR<span class="text-brand">GYM</span></span>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Home</a>
+          <a href="#about" class="nav-link text-sm font-medium text-gray-300 hover:text-white">About</a>
+          <a href="#facilities" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Facilities</a>
+          <a href="#pricing" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Pricing</a>
+          <a href="#reviews" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Reviews</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Contact</a>
+        </div>
+
+        <!-- Call Now (Desktop) -->
+        <a href="tel:+917992251491" class="hidden md:inline-flex items-center gap-2 bg-brand hover:bg-brand-light transition-colors text-white font-semibold text-sm px-5 py-2.5 rounded-full glow">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1.05l-2.21 2.17z"/></svg>
+          Call Now
+        </a>
+
+        <!-- Hamburger (Mobile) -->
+        <button id="menuBtn" aria-label="Open menu" class="md:hidden text-white p-2 focus:outline-none">
+          <svg id="iconOpen" xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Panel -->
+    <div id="mobileMenu" class="md:hidden hidden bg-panel border-t border-white/5">
+      <div class="px-4 py-4 flex flex-col gap-1">
+        <a href="#home" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">Home</a>
+        <a href="#about" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">About</a>
+        <a href="#facilities" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">Facilities</a>
+        <a href="#pricing" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">Pricing</a>
+        <a href="#reviews" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">Reviews</a>
+        <a href="#contact" class="mobile-link px-3 py-3 rounded-lg text-gray-200 hover:bg-white/5">Contact</a>
+        <a href="tel:+917992251491" class="mt-2 inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-5 py-3 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1.05l-2.21 2.17z"/></svg>
+          Call +91 79922 51491
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="relative min-h-screen flex items-center">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80')"></div>
+    <div class="absolute inset-0 hero-overlay"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20 w-full">
+      <div class="max-w-2xl">
+        <span class="inline-flex items-center gap-2 bg-brand/15 border border-brand/40 text-brand text-xs font-semibold px-4 py-1.5 rounded-full uppercase tracking-wider">
+          ⚡ Open 24 Hours • Kochadhaman, Kishanganj
+        </span>
+        <h1 class="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl font-700 leading-tight text-white uppercase">
+          Kishanganj's Premier <span class="text-brand">24/7</span> Fitness Destination
+        </h1>
+        <p class="mt-5 text-lg text-gray-300 leading-relaxed">
+          Premium equipment, expert coaching from <span class="text-white font-semibold">Mr. Akbar</span>, and budget-friendly plans. Transform your body in the cleanest, highest-energy gym in Bihar.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20know%20more%20about%20membership%20plans" target="_blank" rel="noopener"
+             class="inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-light transition-colors text-white font-bold px-8 py-4 rounded-full glow text-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.14c-.24.68-1.42 1.3-1.95 1.35-.5.06-1.15.08-1.86-.12-.43-.13-.98-.31-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.45.3.15.47.13.64-.08.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            Join Now on WhatsApp
+          </a>
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20a%20free%20consultation" target="_blank" rel="noopener"
+             class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 transition-colors text-white font-semibold px-8 py-4 rounded-full text-lg">
+            Get Free Consultation
+          </a>
+        </div>
+
+        <!-- Quick Badges -->
+        <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-xl">
+          <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-center">
+            <p class="text-brand font-display text-xl font-700">4.9★</p>
+            <p class="text-xs text-gray-400 mt-1">258+ Reviews</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-center">
+            <p class="text-brand font-display text-xl font-700">24/7</p>
+            <p class="text-xs text-gray-400 mt-1">Open Hours</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-center">
+            <p class="text-brand font-display text-xl font-700">₹</p>
+            <p class="text-xs text-gray-400 mt-1">Budget-Friendly</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-center">
+            <p class="text-brand font-display text-xl font-700">Pro</p>
+            <p class="text-xs text-gray-400 mt-1">Trainers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="py-20 lg:py-28 bg-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=900&q=80" alt="Star Gym interior in Kishanganj" class="rounded-2xl w-full object-cover h-[420px] shadow-2xl" />
+          <div class="absolute -bottom-6 -right-4 sm:right-6 bg-brand text-white rounded-2xl px-6 py-4 shadow-xl glow">
+            <p class="font-display text-3xl font-700">4.9★</p>
+            <p class="text-xs font-medium">Google Rating</p>
+          </div>
+        </div>
+
+        <div>
+          <span class="text-brand font-semibold uppercase tracking-widest text-sm">About Star Gym</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl font-700 text-white uppercase leading-tight">
+            Where Kishanganj Comes To <span class="text-brand">Get Stronger</span>
+          </h2>
+          <p class="mt-5 text-gray-400 leading-relaxed">
+            Located on the <span class="text-white font-medium">3rd Floor, Indian Bank Building</span> in Kochadhaman, Kishanganj, Star Gym is built for everyone from first-time beginners to seasoned athletes. With a spotlessly clean environment, top-tier equipment, and true 24/7 access, we make world-class fitness affordable for our local community.
+          </p>
+          <p class="mt-4 text-gray-400 leading-relaxed">
+            Our workouts are led by <span class="text-white font-medium">Mr. Akbar Sir</span>, our expert lead trainer known across Kishanganj for personalized coaching that gets real results. Whether you want to build muscle, lose fat, or simply feel your best, he'll guide you every step of the way.
+          </p>
+
+          <ul class="mt-6 space-y-3">
+            <li class="flex items-center gap-3 text-gray-300"><span class="text-brand text-xl">✓</span> Personalized coaching by Mr. Akbar</li>
+            <li class="flex items-center gap-3 text-gray-300"><span class="text-brand text-xl">✓</span> Spotlessly clean, well-lit workout space</li>
+            <li class="flex items-center gap-3 text-gray-300"><span class="text-brand text-xl">✓</span> Premium cardio & strength equipment</li>
+            <li class="flex items-center gap-3 text-gray-300"><span class="text-brand text-xl">✓</span> Trusted by 258+ happy members</li>
+          </ul>
+
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20know%20more%20about%20membership%20plans" target="_blank" rel="noopener"
+             class="mt-8 inline-flex items-center gap-2 bg-brand hover:bg-brand-light transition-colors text-white font-semibold px-7 py-3.5 rounded-full">
+            Start Your Journey
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FACILITIES GALLERY ============ -->
+  <section id="facilities" class="py-20 lg:py-28 bg-panel">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-brand font-semibold uppercase tracking-widest text-sm">Our Facilities</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-700 text-white uppercase">Premium Equipment & Clean Space</h2>
+        <p class="mt-4 text-gray-400">Everything you need to train hard, all under one roof and available around the clock.</p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1637666062717-1c6bcfa4a4df?auto=format&fit=crop&w=800&q=80" alt="Cardio machines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Cardio Zone</h3>
+            <p class="text-sm text-gray-300 mt-1">Treadmills, cycles & ellipticals for peak endurance.</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Strength equipment" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Strength Area</h3>
+            <p class="text-sm text-gray-300 mt-1">Free weights, machines & racks for serious gains.</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Clean gym environment" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Clean Space</h3>
+            <p class="text-sm text-gray-300 mt-1">Hygienic, well-ventilated & spotless at all hours.</p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Dumbbell rack" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Free Weights</h3>
+            <p class="text-sm text-gray-300 mt-1">Complete dumbbell range from light to heavy.</p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=800&q=80" alt="Functional training" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Functional Training</h3>
+            <p class="text-sm text-gray-300 mt-1">Open floor space for HIIT & mobility work.</p>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="group relative overflow-hidden rounded-2xl h-72">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80" alt="Personal training with Mr Akbar" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <h3 class="font-display text-xl font-700 text-white uppercase">Expert Coaching</h3>
+            <p class="text-sm text-gray-300 mt-1">1-on-1 guidance from Mr. Akbar Sir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MEMBERSHIP PLANS ============ -->
+  <section id="pricing" class="py-20 lg:py-28 bg-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-brand font-semibold uppercase tracking-widest text-sm">Membership Plans</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-700 text-white uppercase">Affordable Pricing For Everyone</h2>
+        <p class="mt-4 text-gray-400">Premium value, budget-friendly rates. Choose the plan that fits your goals.</p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Monthly -->
+        <div class="bg-card border border-white/10 rounded-2xl p-8 flex flex-col hover:border-brand/50 transition-colors">
+          <h3 class="font-display text-2xl font-700 text-white uppercase">Monthly</h3>
+          <p class="text-gray-400 text-sm mt-1">Perfect to get started</p>
+          <p class="mt-6"><span class="font-display text-5xl font-700 text-white">₹800</span><span class="text-gray-400">/mo</span></p>
+          <ul class="mt-6 space-y-3 text-gray-300 flex-1">
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> 24/7 gym access</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> All equipment included</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Clean locker facility</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Group guidance</li>
+          </ul>
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20join%20the%20Monthly%20plan" target="_blank" rel="noopener"
+             class="mt-8 inline-flex items-center justify-center bg-white/10 hover:bg-white/20 border border-white/20 transition-colors text-white font-semibold px-6 py-3 rounded-full">
+            Select Plan
+          </a>
+        </div>
+
+        <!-- Quarterly (Featured) -->
+        <div class="relative bg-gradient-to-b from-brand/20 to-card border-2 border-brand rounded-2xl p-8 flex flex-col glow scale-[1.03]">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wide">Most Popular</span>
+          <h3 class="font-display text-2xl font-700 text-white uppercase">Quarterly</h3>
+          <p class="text-gray-300 text-sm mt-1">Best value for consistency</p>
+          <p class="mt-6"><span class="font-display text-5xl font-700 text-white">₹2100</span><span class="text-gray-300">/3mo</span></p>
+          <ul class="mt-6 space-y-3 text-gray-200 flex-1">
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Everything in Monthly</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Save ₹300 vs monthly</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Personalized workout plan</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Priority support</li>
+          </ul>
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20join%20the%20Quarterly%20plan" target="_blank" rel="noopener"
+             class="mt-8 inline-flex items-center justify-center bg-brand hover:bg-brand-light transition-colors text-white font-bold px-6 py-3 rounded-full">
+            Select Plan
+          </a>
+        </div>
+
+        <!-- Annual -->
+        <div class="bg-card border border-white/10 rounded-2xl p-8 flex flex-col hover:border-brand/50 transition-colors">
+          <h3 class="font-display text-2xl font-700 text-white uppercase">Annual</h3>
+          <p class="text-gray-400 text-sm mt-1">Maximum savings</p>
+          <p class="mt-6"><span class="font-display text-5xl font-700 text-white">₹7500</span><span class="text-gray-400">/yr</span></p>
+          <ul class="mt-6 space-y-3 text-gray-300 flex-1">
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Everything in Quarterly</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Save ₹2100 per year</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> Free diet consultation</li>
+            <li class="flex items-center gap-3"><span class="text-brand">✓</span> 1-on-1 sessions with Mr. Akbar</li>
+          </ul>
+          <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20join%20the%20Annual%20plan" target="_blank" rel="noopener"
+             class="mt-8 inline-flex items-center justify-center bg-white/10 hover:bg-white/20 border border-white/20 transition-colors text-white font-semibold px-6 py-3 rounded-full">
+            Select Plan
+          </a>
+        </div>
+      </div>
+      <p class="text-center text-gray-500 text-sm mt-8">* Prices are indicative. Message us on WhatsApp for current offers and admission details.</p>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS SLIDER ============ -->
+  <section id="reviews" class="py-20 lg:py-28 bg-panel">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="text-brand font-semibold uppercase tracking-widest text-sm">Testimonials</span>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl font-700 text-white uppercase">Loved By Our Members</h2>
+      <p class="mt-4 text-gray-400">Rated <span class="text-white font-semibold">4.9★</span> across 258+ Google reviews.</p>
+
+      <!-- Slider -->
+      <div class="relative mt-14">
+        <div id="sliderTrack" class="overflow-hidden">
+          <!-- Slide 1 -->
+          <div class="slide fade-slide">
+            <div class="bg-card border border-white/10 rounded-2xl p-8 sm:p-10">
+              <div class="text-brand text-2xl mb-4">★★★★★</div>
+              <p class="text-lg text-gray-200 leading-relaxed">"Best gym in Kishanganj hands down. The equipment is top quality and the place is always clean. Mr. Akbar's guidance completely changed my training. Highly recommended!"</p>
+              <div class="mt-6">
+                <p class="font-semibold text-white">Manjesh Jatav</p>
+                <p class="text-sm text-gray-400">Google Review</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide fade-slide hidden">
+            <div class="bg-card border border-white/10 rounded-2xl p-8 sm:p-10">
+              <div class="text-brand text-2xl mb-4">★★★★★</div>
+              <p class="text-lg text-gray-200 leading-relaxed">"24/7 access is a game changer for my work schedule. I can train whenever I want, and the atmosphere is always motivating. Great value for the price too."</p>
+              <div class="mt-6">
+                <p class="font-semibold text-white">Ali Irani</p>
+                <p class="text-sm text-gray-400">Google Review</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide fade-slide hidden">
+            <div class="bg-card border border-white/10 rounded-2xl p-8 sm:p-10">
+              <div class="text-brand text-2xl mb-4">★★★★★</div>
+              <p class="text-lg text-gray-200 leading-relaxed">"Clean, affordable and truly professional. As a beginner I felt welcomed from day one. The trainers actually care about your progress. Star Gym deserves the 5 stars."</p>
+              <div class="mt-6">
+                <p class="font-semibold text-white">Reza Khurshid</p>
+                <p class="text-sm text-gray-400">Google Review</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center justify-center gap-4 mt-8">
+          <button id="prevBtn" aria-label="Previous review" class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 hover:bg-brand transition-colors text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <div id="dots" class="flex gap-2"></div>
+          <button id="nextBtn" aria-label="Next review" class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 hover:bg-brand transition-colors text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA STRIP ============ -->
+  <section class="py-16 bg-brand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div>
+        <h2 class="font-display text-3xl font-700 text-white uppercase">Ready To Start Your Transformation?</h2>
+        <p class="text-white/90 mt-2">Join Star Gym today. Message us or call now, we're open 24 hours.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20know%20more%20about%20membership%20plans" target="_blank" rel="noopener"
+           class="inline-flex items-center justify-center gap-2 bg-white text-brand font-bold px-7 py-3.5 rounded-full hover:bg-gray-100 transition-colors">
+          WhatsApp Us
+        </a>
+        <a href="tel:+917992251491" class="inline-flex items-center justify-center gap-2 bg-ink/30 border border-white/40 text-white font-semibold px-7 py-3.5 rounded-full hover:bg-ink/50 transition-colors">
+          Call +91 79922 51491
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER / CONTACT ============ -->
+  <footer id="contact" class="bg-ink pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Contact Info -->
+        <div>
+          <a href="#home" class="flex items-center gap-2">
+            <span class="text-brand text-3xl leading-none">★</span>
+            <span class="font-display text-2xl font-700 tracking-wide text-white">STAR<span class="text-brand">GYM</span></span>
+          </a>
+          <p class="mt-4 text-gray-400 max-w-md leading-relaxed">
+            Kishanganj's premier 24/7 fitness destination. Premium equipment, expert coaching by Mr. Akbar, and budget-friendly plans in Kochadhaman.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-start gap-3">
+              <span class="text-brand text-xl mt-0.5">📍</span>
+              <p class="text-gray-300">3rd Floor, Indian Bank Building,<br />Kochadhaman, Kishanganj, Bihar</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-brand text-xl">📞</span>
+              <a href="tel:+917992251491" class="text-gray-300 hover:text-brand transition-colors">+91 79922 51491</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-brand text-xl">🕒</span>
+              <p class="text-gray-300">Open 24 Hours, 7 Days a Week</p>
+            </div>
+          </div>
+
+          <!-- Nav + Social -->
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20know%20more%20about%20membership%20plans" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-light transition-colors text-white font-semibold px-5 py-2.5 rounded-full text-sm">WhatsApp</a>
+            <a href="tel:+917992251491" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 transition-colors text-white font-semibold px-5 py-2.5 rounded-full text-sm">Call Now</a>
+          </div>
+        </div>
+
+        <!-- Google Map -->
+        <div class="rounded-2xl overflow-hidden border border-white/10 min-h-[320px]">
+          <iframe
+            title="Star Gym Kishanganj Location"
+            src="https://www.google.com/maps?q=Kochadhaman%2C%20Kishanganj%2C%20Bihar&output=embed"
+            width="100%" height="100%" style="border:0; min-height:320px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <div class="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-gray-500 text-sm">© <span id="year"></span> Star Gym, Kishanganj. All rights reserved.</p>
+        <div class="flex gap-6 text-sm text-gray-400">
+          <a href="#home" class="hover:text-brand transition-colors">Home</a>
+          <a href="#facilities" class="hover:text-brand transition-colors">Facilities</a>
+          <a href="#pricing" class="hover:text-brand transition-colors">Pricing</a>
+          <a href="#contact" class="hover:text-brand transition-colors">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+  <a href="https://wa.me/917992251491?text=Hi%20Star%20Gym%2C%20I%20want%20to%20know%20more%20about%20membership%20plans" target="_blank" rel="noopener"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 z-50 w-14 h-14 flex items-center justify-center bg-green-500 hover:bg-green-600 rounded-full shadow-2xl transition-transform hover:scale-110">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.14c-.24.68-1.42 1.3-1.95 1.35-.5.06-1.15.08-1.86-.12-.43-.13-.98-.31-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.45.3.15.47.13.64-.08.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+  </a>
+
+  <!-- ============ VANILLA JAVASCRIPT ============ -->
+  <script>
+    // ---- Mobile Hamburger Menu ----
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const iconOpen = document.getElementById('iconOpen');
+    const iconClose = document.getElementById('iconClose');
+
+    function toggleMenu(forceClose) {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (forceClose || !isHidden) {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      } else {
+        mobileMenu.classList.remove('hidden');
+        iconOpen.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+      }
+    }
+
+    menuBtn.addEventListener('click', () => toggleMenu(false));
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => toggleMenu(true));
+    });
+
+    // ---- Testimonials Slider ----
+    const slides = document.querySelectorAll('.slide');
+    const dotsContainer = document.getElementById('dots');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    let current = 0;
+    let autoTimer;
+
+    // Build dots dynamically
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.setAttribute('aria-label', 'Go to review ' + (i + 1));
+      dot.className = 'w-2.5 h-2.5 rounded-full bg-white/30 transition-colors';
+      dot.addEventListener('click', () => showSlide(i));
+      dotsContainer.appendChild(dot);
+    });
+    const dots = dotsContainer.querySelectorAll('button');
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('hidden', i !== current);
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('bg-brand', i === current);
+        dot.classList.toggle('bg-white/30', i !== current);
+      });
+    }
+
+    function nextSlide() { showSlide(current + 1); }
+    function prevSlide() { showSlide(current - 1); }
+
+    function startAuto() {
+      autoTimer = setInterval(nextSlide, 5000);
+    }
+    function resetAuto() {
+      clearInterval(autoTimer);
+      startAuto();
+    }
+
+    nextBtn.addEventListener('click', () => { nextSlide(); resetAuto(); });
+    prevBtn.addEventListener('click', () => { prevSlide(); resetAuto(); });
+
+    showSlide(0);
+    startAuto();
+
+    // ---- Dynamic Footer Year ----
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ---- Shrink header shadow on scroll ----
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-lg', 'shadow-black/40');
+      } else {
+        header.classList.remove('shadow-lg', 'shadow-black/40');
+      }
+    });
+  </script>
+</body>
+</html>
